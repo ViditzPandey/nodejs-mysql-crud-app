@@ -188,5 +188,4 @@ If you have any feedback or suggestions, feel free to connect with me on LinkedI
 ---
 
 ## ⭐ Support
-
 If you found this project helpful, consider giving it a ⭐ on GitHub!
